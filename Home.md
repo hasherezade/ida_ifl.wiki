@@ -9,7 +9,7 @@ IFL is recommended to be used as a side view. It lists all the functions defined
 
 All the addresses (marked blue on the picture) are clickable, and will move us directly to the specific address in the code view. The functions names (yellow/orange on the picture) are editable - and help renaming each function very quickly.
 
-![](img/ifl_view.png)
+![](../img/ifl_view.png)
 
 The plugin allows us to sort the functions by particular criteria, and to apply filters. We can search for a function, using i.e. its start, fragment of the name, or a regular expression.
 
