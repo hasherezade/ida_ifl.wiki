@@ -9,15 +9,15 @@ IFL is recommended to be used as a side view. It lists all the functions defined
 
 All the addresses (marked blue on the picture) are clickable, and will move us directly to the specific address in the code view. The functions names (yellow/orange on the picture) are editable - and help renaming each function very quickly.
 
-![](../img/ifl_view.png)
+![](https://github.com/hasherezade/ida_ifl/wiki//img/ifl_view.png)
 
 The plugin allows us to sort the functions by particular criteria, and to apply filters. We can search for a function, using i.e. its start, fragment of the name, or a regular expression.
 
-![](img/ifl_filter.png)
+![](https://github.com/hasherezade/ida_ifl/wiki/img/ifl_filter.png)
 
 IFL maximally shortens the time to find where our function of interest was used, and lets us browse through all there places click by click.
 
-![](img/refered_by.png)
+![](https://github.com/hasherezade/ida_ifl/wiki/img/refered_by.png)
 
 It also lets us find all the dependencies of our function, and navigate through all other functions that it calls.
 
@@ -25,7 +25,7 @@ It also lets us find all the dependencies of our function, and navigate through 
 
 The names of the functions can be exported to an external list.
 
-![](img/save_names.png)
+![](https://github.com/hasherezade/ida_ifl/wiki/img/save_names.png)
 
 The exported list has a simple format - comma separated in case of CSV, and ';' separated in case of TAG:
 
@@ -41,7 +41,7 @@ Just as IFL allows to export functions names into CSV or TAG format, it can also
 
 By clicking the button "Load names" you get access to several types that can be loaded.
 
-![](img/load_names.png)
+![](https://github.com/hasherezade/ida_ifl/wiki/img/load_names.png)
 
 By loading CSV or TAG into our IDB, we can quickly apply functions' names, or set comments in the code. It enables sharing information across various different tools. Additionally, the `.IMPORTS.TXT` format allow to load resolved lists of imported functions, with the help of which we can add a custom, external IAT to the shellcode dumped from memory.
 
@@ -56,7 +56,7 @@ For example, it helps us label functions that are resolved on fly. Details are d
 
 Example - The visible comments in the code, describing called APIs, and transitions between different sections, come from the TinyTracer's tracelog loaded with the help of IFL:
 
-![](img/tracelog_applied.png)
+![](https://github.com/hasherezade/ida_ifl/wiki/img/tracelog_applied.png)
 
 ### The `.imports.txt` format
 
